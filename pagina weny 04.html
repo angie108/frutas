@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Información sobre las Frutas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fdf6e3;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 30px 10px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            background-color: #388E3C;
+            padding: 15px;
+        }
+
+        nav a {
+            text-decoration: none;
+        }
+
+        nav button {
+            background-color: white;
+            color: #388E3C;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-size: 1em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        nav button:hover {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        .contenido {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        .fruta {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+            padding: 20px;
+            margin-bottom: 25px;
+            text-align: center;
+            scroll-margin-top: 100px;
+        }
+
+        .fruta h2 {
+            color: #4CAF50;
+        }
+
+        .fruta img {
+            border-radius: 10px;
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 15px;
+        }
+
+        .fruta p {
+            text-align: left;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Información sobre las Frutas</h1>
+    </header>
+
+    <nav>
+        <a href="#manzana"><button>Manzana</button></a>
+        <a href="#platano"><button>Plátano</button></a>
+        <a href="#naranja"><button>Naranja</button></a>
+        <a href="#fresa"><button>Fresa</button></a>
+    </nav>
+
+    <div class="contenido">
+        <p>Las frutas son alimentos de origen vegetal, ricos en vitaminas, minerales y fibra, esenciales para una alimentación saludable.</p>
+
+        <div class="fruta" id="manzana">
+            <h2>Manzana</h2>
+            <img src="https://www.recetasnestlecam.com/sites/default/files/2022-04/manzana-verde-y-roja.jpg" alt="Manzana">
+            <p><strong>Beneficios:</strong> Rica en fibra y vitamina C. Ayuda a mejorar la digestión y fortalece el sistema inmunológico.</p>
+        </div>
+
+        <div class="fruta" id="platano">
+            <h2>Plátano</h2>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxuOB_Wzij3-kmoyO4VBubVNPlPDMvS0JM5GsjWO6-ew&s=10" alt="Plátano">
+            <p><strong>Beneficios:</strong> Excelente fuente de potasio y energía, ideal antes o después de hacer ejercicio.</p>
+        </div>
+
+        <div class="fruta" id="naranja">
+            <h2>Naranja</h2>
+            <img src="https://www.recetasnestlecam.com/sites/default/files/2024-01/propiedades-naranja-frutas-enteras-partida.jpg" alt="Naranja">
+            <p><strong>Beneficios:</strong> Muy conocida por su alto contenido de vitamina C, que ayuda a prevenir resfriados.</p>
+        </div>
+
+        <div class="fruta" id="fresa">
+            <h2>Fresa</h2>
+            <img src="https://www.finedininglovers.es/sites/default/files/article_content_images/fresas%C2%A9iStock.jpg" alt="Fresa">
+            <p><strong>Beneficios:</strong> Contiene antioxidantes y es baja en calorías, perfecta como snack saludable.</p>
+        </div>
+    </div>
+</body>
+</html>
